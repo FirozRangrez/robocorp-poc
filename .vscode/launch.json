@@ -1,0 +1,22 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug current POC file",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "robocorp.tasks",
+      "args": ["run", "${file}", "--output-dir", "output/${fileBasenameNoExtension}"],
+      "cwd": "${workspaceFolder}",
+      "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+      "env": {
+        "PYTHONPATH": "${workspaceFolder}/tasks",
+        "PYTHONIOENCODING": "utf-8",
+        "ROBOT_ARTIFACTS": "${workspaceFolder}/output/${fileBasenameNoExtension}",
+        "POC_HEADLESS": "0"
+      },
+      "justMyCode": false,
+      "console": "integratedTerminal"
+    }
+  ]
+}

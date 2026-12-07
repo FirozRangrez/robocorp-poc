@@ -1,0 +1,18 @@
+{
+  "email": {
+    "mode": "file",
+    "to": "you@company.com",
+    "cc": "",
+    "smtp": {
+      "host": "smtp.office365.com",
+      "port": 587,
+      "user": "",
+      "from": "",
+      "password_env": "SMTP_PASSWORD"
+    }
+  },
+  "_help": {
+    "email.mode": "file = save a ready-to-send .eml in the output folder (double-click opens it in Outlook). outlook_draft = open the email in Outlook on this PC, you click Send. outlook_send = send it through Outlook on this PC. smtp = send through the smtp settings; the password is read from the environment variable named in password_env (in Control Room it would come from the Vault).",
+    "email.to": "Separate several addresses with ;"
+  }
+}
