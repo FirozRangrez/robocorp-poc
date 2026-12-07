@@ -1,0 +1,9 @@
+# Robocorp open-source automation stack (same packages conda.yaml installs for RCC)
+robocorp==3.2.0            # tasks, log, workitems, vault, storage
+robocorp-browser==2.4.0    # Playwright-based web automation
+robocorp-windows==2.0.0    # Windows desktop automation (UI Automation)
+robocorp-excel==0.6.0      # Excel read/write
+robocorp-truststore        # use the Windows certificate store (corporate proxies)
+rpaframework-pdf           # RPA.PDF: HTML -> PDF, merge, read
+openpyxl==3.1.5
+requests
