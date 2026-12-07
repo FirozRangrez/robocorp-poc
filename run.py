@@ -5,6 +5,8 @@
     py run.py poc2 --drops      ... with fake price drops, so the alert shows
     py run.py poc3              Desktop: Calculator + Notepad (uses mouse/keyboard!)
     py run.py poc4              REST API CRUD (no browser)
+    py run.py poc4 --slow       ... pausing 8 s after each step (for a demo)
+    py run.py poc4 --keep       ... and leave the records online (no cleanup)
     py run.py web               poc1 + poc2 + poc4 (everything except the desktop one)
     add --headless              hide the browser
 
@@ -48,6 +50,8 @@ def main():
         "PYTHONIOENCODING": "utf-8",  # robocorp.log cannot handle "utf-8:surrogateescape"
         "POC_HEADLESS": "1" if "--headless" in args else "0",
         "POC_SIMULATE_DROPS": "1" if "--drops" in args else "0",
+        "POC_SLOW": "1" if "--slow" in args else "0",
+        "POC_KEEP": "1" if "--keep" in args else "0",
     }
 
     results = {}
